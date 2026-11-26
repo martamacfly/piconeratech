@@ -39,6 +39,10 @@ const copy = {
     "filters.apps": "Apps",
     "filters.games": "Juegos",
     "filters.tools": "Herramientas",
+    "filters.android": "Android",
+    "filters.web": "Web",
+    "filters.group": "En grupo",
+    "filters.soon": "Próximamente",
     "youlist.aria": "YouList en Chrome Web Store",
     "youlist.alt": "Icono de YouList",
     "youlist.desc":
@@ -154,6 +158,10 @@ const copy = {
     "filters.apps": "Apps",
     "filters.games": "Games",
     "filters.tools": "Tools",
+    "filters.android": "Android",
+    "filters.web": "Web",
+    "filters.group": "Party",
+    "filters.soon": "Coming soon",
     "youlist.aria": "YouList on the Chrome Web Store",
     "youlist.alt": "YouList icon",
     "youlist.desc": "Sort your YouTube subscriptions into lists by topic and see only what's new in each. A Chrome extension.",
@@ -310,22 +318,37 @@ if (toggle && links) {
   });
 }
 
+const filterTests = {
+  all: () => true,
+  android: (card) => card.querySelector(".tag-android"),
+  web: (card) => card.querySelector(".tag-web"),
+  grupo: (card) => card.querySelector(".tag-group"),
+  soon: (card) => card.querySelector(".btn-soon"),
+};
+
+const matchesFilter = (card, filter) =>
+  Boolean(filterTests[filter] ? filterTests[filter](card) : card.dataset.group === filter);
+
 filters.forEach((button) => {
-  const group = button.dataset.filter;
+  const filter = button.dataset.filter;
   const count = button.querySelector(".filter-count");
   if (count) {
-    count.textContent = [...projects].filter((card) => group === "all" || card.dataset.group === group).length;
+    count.textContent = [...projects].filter((card) => matchesFilter(card, filter)).length;
   }
 
   button.addEventListener("click", () => {
-    const group = button.dataset.filter;
-
     filters.forEach((item) => item.setAttribute("aria-pressed", "false"));
     button.setAttribute("aria-pressed", "true");
+    button.scrollIntoView({ block: "nearest", inline: "nearest" });
 
     projects.forEach((card) => {
-      const match = group === "all" || card.dataset.group === group;
+      const match = matchesFilter(card, filter);
       card.classList.toggle("hidden", !match);
+      if (match) {
+        card.classList.remove("is-entering");
+        void card.offsetWidth;
+        card.classList.add("is-entering");
+      }
     });
   });
 });
