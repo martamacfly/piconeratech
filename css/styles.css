@@ -444,19 +444,58 @@ h2 {
 }
 
 .filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
   border: 1px solid var(--line);
   background: var(--cream);
   color: var(--ink-soft);
   border-radius: 999px;
-  padding: 0.4rem 0.9rem;
+  padding: 0.5rem 0.6rem 0.5rem 1.05rem;
   cursor: pointer;
   font: inherit;
+  font-weight: 600;
+  transition: background 0.2s, color 0.2s, border-color 0.2s, transform 0.2s;
+}
+
+.filter:hover {
+  border-color: var(--copper-bright);
+  color: var(--copper-deep);
+  transform: translateY(-1px);
+}
+
+.filter-count {
+  min-width: 1.6rem;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  background: var(--paper-2);
+  color: var(--ink-soft);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-align: center;
+  transition: background 0.2s, color 0.2s;
 }
 
 .filter[aria-pressed="true"] {
-  background: var(--ink);
+  background: var(--copper);
   color: var(--cream);
-  border-color: var(--ink);
+  border-color: var(--copper);
+  box-shadow: 0 8px 18px rgba(122, 62, 40, 0.22);
+}
+
+.filter[aria-pressed="true"] .filter-count {
+  background: var(--cream);
+  color: var(--copper-deep);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .filter {
+    transition: none;
+  }
+
+  .filter:hover {
+    transform: none;
+  }
 }
 
 .projects {

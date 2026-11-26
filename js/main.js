@@ -35,9 +35,9 @@ const copy = {
     "work.intro":
       "Una selección de lo que ya existe en GitHub. Esta base se irá completando con capturas, tiendas y casos.",
     "filters.label": "Filtrar proyectos",
-    "filters.all": "Todas",
+    "filters.all": "Todos",
     "filters.apps": "Apps",
-    "filters.leisure": "Ocio",
+    "filters.games": "Juegos",
     "filters.tools": "Herramientas",
     "youlist.aria": "YouList en Chrome Web Store",
     "youlist.alt": "Icono de YouList",
@@ -152,7 +152,7 @@ const copy = {
     "filters.label": "Filter projects",
     "filters.all": "All",
     "filters.apps": "Apps",
-    "filters.leisure": "Leisure",
+    "filters.games": "Games",
     "filters.tools": "Tools",
     "youlist.aria": "YouList on the Chrome Web Store",
     "youlist.alt": "YouList icon",
@@ -311,6 +311,12 @@ if (toggle && links) {
 }
 
 filters.forEach((button) => {
+  const group = button.dataset.filter;
+  const count = button.querySelector(".filter-count");
+  if (count) {
+    count.textContent = [...projects].filter((card) => group === "all" || card.dataset.group === group).length;
+  }
+
   button.addEventListener("click", () => {
     const group = button.dataset.filter;
 
