@@ -47,11 +47,6 @@ const copy = {
     "youlist.alt": "Icono de YouList",
     "youlist.desc":
       "Ordena tus suscripciones de YouTube en listas por tema y ve solo lo nuevo de cada una. Extensión para Chrome.",
-    "bienestoy.aria": "Bienestoy, abrir la app",
-    "bienestoy.repoAria": "Bienestoy en GitHub",
-    "bienestoy.alt": "Icono de Bienestoy",
-    "bienestoy.desc":
-      "Marca cada día si cumpliste tu rutina y sigue tu peso y tus medidas en el mismo sitio. Tus datos no salen del móvil.",
     "checkeasy.aria": "Checkeasy en Google Play",
     "checkeasy.alt": "Icono de Checkeasy",
     "checkeasy.desc": "Haz una lista maestra una vez y adáptala a cada viaje. Marca lo que ya va en la maleta y no te dejes nada.",
@@ -164,10 +159,6 @@ const copy = {
     "youlist.aria": "YouList on the Chrome Web Store",
     "youlist.alt": "YouList icon",
     "youlist.desc": "Sort your YouTube subscriptions into lists by topic and see only what's new in each. A Chrome extension.",
-    "bienestoy.aria": "Bienestoy, open the app",
-    "bienestoy.repoAria": "Bienestoy on GitHub",
-    "bienestoy.alt": "Bienestoy icon",
-    "bienestoy.desc": "Check off each day whether you kept your routine and track your weight and measurements in one place. Your data stays on your phone.",
     "checkeasy.aria": "Checkeasy on Google Play",
     "checkeasy.alt": "Checkeasy icon",
     "checkeasy.desc": "Build a master list once and adapt it to every trip. Tick off what's already in the suitcase and leave nothing behind.",
