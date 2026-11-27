@@ -65,6 +65,7 @@ const copy = {
     "rocketa.banner": "assets/apps/banners/rocketa.jpg?v=20261019",
     "rocketa.desc": "Elige el momento justo para despegar y deja que la gravedad te lleve hasta la meta. 64 niveles de precisión.",
     "shame.alt": "Icono de Shame!",
+    "shame.aria": "Shame! en Google Play",
     "shame.desc": "Un móvil en el centro y cartas que piden anécdotas. Contadlas en voz alta y descubrid lo que nunca os habíais dicho.",
     "slash.aria": "Slash Highlight en GitHub",
     "slash.alt": "Icono de Slash Highlight",
@@ -176,6 +177,7 @@ const copy = {
     "rocketa.banner": "assets/apps/banners/rocketa-en.jpg?v=20261019",
     "rocketa.desc": "Pick the right moment to launch and let gravity carry you to the goal. 64 levels of precision.",
     "shame.alt": "Shame! icon",
+    "shame.aria": "Shame! on Google Play",
     "shame.desc": "One phone in the middle and cards that ask for anecdotes. Tell them out loud and find out what you'd never told each other.",
     "slash.aria": "Slash Highlight on GitHub",
     "slash.alt": "Slash Highlight icon",
@@ -305,6 +307,32 @@ if (toggle && links) {
       toggle.setAttribute("aria-expanded", "false");
     });
   });
+}
+
+const navLinks = links ? [...links.querySelectorAll('a[href^="#"]')] : [];
+const navSections = navLinks
+  .map((link) => document.querySelector(link.getAttribute("href")))
+  .filter(Boolean);
+
+const updateCurrentNav = () => {
+  const line = window.innerHeight * 0.35;
+  let current = null;
+  navSections.forEach((section) => {
+    if (section.getBoundingClientRect().top <= line) current = section;
+  });
+  if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+    current = navSections[navSections.length - 1] || current;
+  }
+  navLinks.forEach((link) => {
+    if (current && link.getAttribute("href") === "#" + current.id) link.setAttribute("aria-current", "true");
+    else link.removeAttribute("aria-current");
+  });
+};
+
+if (navSections.length) {
+  updateCurrentNav();
+  window.addEventListener("scroll", updateCurrentNav, { passive: true });
+  window.addEventListener("resize", updateCurrentNav);
 }
 
 const filterTests = {
