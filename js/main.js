@@ -346,6 +346,22 @@ const filterTests = {
 const matchesFilter = (card, filter) =>
   Boolean(filterTests[filter] ? filterTests[filter](card) : card.dataset.group === filter);
 
+const filterBar = document.querySelector(".filters");
+
+if (filterBar) {
+  const updateFilterOverflow = () => {
+    filterBar.classList.toggle("is-overflowing", filterBar.scrollWidth > filterBar.clientWidth + 1);
+  };
+  updateFilterOverflow();
+  if ("ResizeObserver" in window) {
+    const observer = new ResizeObserver(updateFilterOverflow);
+    observer.observe(filterBar);
+    filterBar.querySelectorAll(".filter-set").forEach((set) => observer.observe(set));
+  } else {
+    window.addEventListener("resize", updateFilterOverflow);
+  }
+}
+
 filters.forEach((button) => {
   const filter = button.dataset.filter;
   const count = button.querySelector(".filter-count");
