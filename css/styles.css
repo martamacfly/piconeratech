@@ -798,6 +798,25 @@ h2 {
   font-size: 0.92rem;
 }
 
+/* Insignia oficial de Google Play: el PNG trae margen transparente, se compensa con margen negativo. */
+.play-badge {
+  display: inline-block;
+  margin: -0.55rem -0.6rem;
+  line-height: 0;
+  border-radius: 10px;
+}
+
+.play-badge img {
+  display: block;
+  height: 3.6rem;
+  width: auto;
+}
+
+.play-badge:focus-visible {
+  outline: 2px solid var(--copper);
+  outline-offset: -0.4rem;
+}
+
 .project-actions .btn-primary::after,
 .project-actions .btn-ghost::after {
   content: "↗";
