@@ -82,6 +82,8 @@ const copy = {
       "Todos responden en secreto y tú adivinas el orden. Un juego en grupo para ver cuánto conoces a tu gente.",
     "tetengocalado.url": "https://tetengocalado.com/es",
     "pasarratos.alt": "Icono de Pasarratos",
+    "pasarratos.aria": "Pasarratos, jugar en el navegador",
+    "pasarratos.android": "Android, próximamente",
     "pasarratos.desc":
       "17 pasatiempos de números, palabras y lógica: sudoku, crucigrama, sopa de letras y más. Con reto del día, niveles y logros.",
     "quotadock.aria": "QuotaDock en GitHub: código y descargas para Windows",
@@ -195,6 +197,8 @@ const copy = {
       "Everyone answers in secret and you guess the order. A group game to see how well you know your people.",
     "tetengocalado.url": "https://tetengocalado.com/en",
     "pasarratos.alt": "Pasarratos icon",
+    "pasarratos.aria": "Pasarratos, play in your browser",
+    "pasarratos.android": "Android coming soon",
     "pasarratos.desc":
       "17 number, word and logic puzzles: sudoku, crosswords, word search and more. With a daily challenge, levels and achievements.",
     "quotadock.aria": "QuotaDock on GitHub: source code and Windows downloads",
