@@ -852,6 +852,10 @@ html[lang="es"] .play-badge {
   font-size: 0.85em;
 }
 
+.project-actions .btn-more::after {
+  content: "→";
+}
+
 .btn-soon {
   border-color: color-mix(in srgb, var(--ember) 50%, var(--line));
   color: var(--copper-deep);

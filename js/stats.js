@@ -36,6 +36,7 @@
   if(h==='play.google.com')return 'google_play';
   if(h==='chromewebstore.google.com')return 'chrome_web_store';
   if(h==='github.com')return 'github';
+  if(h===location.hostname)return 'pagina_propia';
   return 'web';
  }
 
@@ -47,6 +48,12 @@
   if(card&&el.tagName==='A'){
    const nombre=(card.querySelector('h4')||{}).textContent||'?';
    stat('clic_proyecto',{proyecto:nombre.trim(),destino:destino(el),categoria:card.dataset.group,url:el.href},true);
+   return;
+  }
+  // Páginas propias de una app: el botón de la tienda cuenta igual que en la portada
+  const pagina=document.body.dataset;
+  if(pagina.proyecto&&el.tagName==='A'&&destino(el)==='google_play'){
+   stat('clic_proyecto',{proyecto:pagina.proyecto,destino:'google_play',categoria:pagina.categoria,url:el.href,desde:'pagina_propia'},true);
    return;
   }
   if(el.dataset.filter){stat('filtro_proyectos',{filtro:el.dataset.filter});return}
