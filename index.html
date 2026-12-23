@@ -26,7 +26,7 @@
       href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/styles.css?v=20261129b" />
+    <link rel="stylesheet" href="css/styles.css?v=20261223b" />
   </head>
   <body>
     <a class="skip" href="#contenido" data-i18n="skip">Saltar al contenido</a>
@@ -147,10 +147,7 @@
           <div class="section-head">
             <p class="eyebrow" data-i18n="work.eyebrow">Porfolio</p>
             <h2 class="title-line" data-i18n="work.title">Proyectos</h2>
-            <p data-i18n="work.intro">
-              Una selección de lo que ya existe en GitHub.
-              Esta base se irá completando con capturas, tiendas y casos.
-            </p>
+            <p data-i18n="work.intro">Apps, juegos y herramientas que hemos hecho porque nos hacían falta.</p>
           </div>
 
           <div class="filters" role="group" aria-label="Filtrar proyectos" data-i18n-aria="filters.label">
@@ -160,43 +157,17 @@
               <button class="filter" type="button" data-filter="juegos" aria-pressed="false"><svg class="filter-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8h10a4.5 4.5 0 0 1 4.4 5.5l-.9 4a2.5 2.5 0 0 1-4.2 1.2L14 16.5h-4l-2.3 2.2a2.5 2.5 0 0 1-4.2-1.2l-.9-4A4.5 4.5 0 0 1 7 8z"/><path d="M8 11v3M6.5 12.5h3"/><circle cx="15.5" cy="12" r=".6" fill="currentColor"/><circle cx="17" cy="13.8" r=".6" fill="currentColor"/></svg><span data-i18n="filters.games">Juegos</span><span class="filter-count" aria-hidden="true"></span></button>
               <button class="filter" type="button" data-filter="herramientas" aria-pressed="false"><svg class="filter-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0 5 5L21 12.6l-.2.2a4 4 0 0 1-4.7.7l-8.6 8.6a2 2 0 0 1-2.8-2.8l8.6-8.6a4 4 0 0 1 .7-4.7l.2-.2z"/></svg><span data-i18n="filters.tools">Herramientas</span><span class="filter-count" aria-hidden="true"></span></button>
             </div>
-            <span class="filter-divider" aria-hidden="true"></span>
-            <div class="filter-set">
-              <button class="filter" type="button" data-filter="android" aria-pressed="false"><svg class="filter-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16v-3a7 7 0 0 1 14 0v3z"/><path d="M7.5 7.5 6 5M16.5 7.5 18 5"/><circle cx="9.5" cy="12.5" r=".8" fill="currentColor"/><circle cx="14.5" cy="12.5" r=".8" fill="currentColor"/></svg><span data-i18n="filters.android">Android</span><span class="filter-count" aria-hidden="true"></span></button>
-              <button class="filter" type="button" data-filter="web" aria-pressed="false"><svg class="filter-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span data-i18n="filters.web">Web</span><span class="filter-count" aria-hidden="true"></span></button>
-              <button class="filter" type="button" data-filter="escritorio" aria-pressed="false"><svg class="filter-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M9 20h6M12 16v4"/></svg><span data-i18n="filters.desktop">Escritorio</span><span class="filter-count" aria-hidden="true"></span></button>
-              <button class="filter" type="button" data-filter="grupo" aria-pressed="false"><svg class="filter-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2A4.5 4.5 0 0 1 21 18.5"/></svg><span data-i18n="filters.group">En grupo</span><span class="filter-count" aria-hidden="true"></span></button>
-              <button class="filter" type="button" data-filter="soon" aria-pressed="false"><svg class="filter-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg><span data-i18n="filters.soon">Próximamente</span><span class="filter-count" aria-hidden="true"></span></button>
-            </div>
           </div>
 
-          <div class="projects">
-            <article class="card project" data-group="herramientas">
-              <div class="project-visual has-banner banner-wide banner-full">
-                <img class="project-banner" src="assets/apps/banners/youlist.png?v=20260927f" alt="" />
-                <img class="project-logo" src="assets/apps/youlist.png" alt="Icono de YouList" data-i18n-alt="youlist.alt" />
-              </div>
-              <div class="project-body">
-                <h3>YouList</h3>
-                <p data-i18n="youlist.desc">Ordena tus suscripciones de YouTube en listas por tema y ve solo lo nuevo de cada una. Extensión para Chrome.</p>
-                <div class="meta">
-                  <span class="tag tag-tool" data-i18n="tag.tool">Herramienta</span>
-                  <span class="tag tag-addon" data-i18n="tag.extension">Extensión</span>
-                  <span class="tag tag-chrome">Chrome</span>
-                </div>
-                <div class="project-actions">
-                  <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/youlist/eoebdcfjbcekibmejjakkgenbfdcoddm" target="_blank" rel="noopener noreferrer" aria-label="YouList en Chrome Web Store" data-i18n-aria="youlist.aria">Chrome Web Store</a>
-                </div>
-              </div>
-            </article>
-
+          <div class="project-group">
+            <h3 class="group-title" data-i18n="work.featured">Destacados</h3>
+            <div class="projects projects-featured">
             <article class="card project" data-group="apps">
               <div class="project-visual has-banner">
                 <img class="project-banner" src="assets/apps/banners/checkeasy.jpg" alt="" />
-                <img class="project-logo" src="assets/apps/checkeasy.png" alt="Icono de Checkeasy" data-i18n-alt="checkeasy.alt" />
               </div>
               <div class="project-body">
-                <h3>Checkeasy</h3>
+                <h4>Checkeasy</h4>
                 <p data-i18n="checkeasy.desc">Haz una lista maestra una vez y adáptala a cada viaje. Marca lo que ya va en la maleta y no te dejes nada.</p>
                 <div class="meta">
                   <span class="tag tag-app" data-i18n="tag.app">App</span>
@@ -211,10 +182,9 @@
             <article class="card project" data-group="apps">
               <div class="project-visual has-banner banner-full">
                 <img class="project-banner" src="assets/apps/banners/moybi.jpg?v=20261009" alt="" />
-                <img class="project-logo" src="assets/apps/moybi.png" alt="Icono de MoyBi" data-i18n-alt="moybi.alt" />
               </div>
               <div class="project-body">
-                <h3>MoyBi</h3>
+                <h4>MoyBi</h4>
                 <p data-i18n="moybi.desc">Cataloga tus monedas y billetes con fotos y etiquetas y ordénalos en colecciones. Todo guardado en tu dispositivo.</p>
                 <div class="meta">
                   <span class="tag tag-app" data-i18n="tag.app">App</span>
@@ -226,13 +196,30 @@
               </div>
             </article>
 
+            <article class="card project" data-group="herramientas">
+              <div class="project-visual has-banner banner-wide banner-full">
+                <img class="project-banner" src="assets/apps/banners/youlist.png?v=20260927f" alt="" />
+              </div>
+              <div class="project-body">
+                <h4>YouList</h4>
+                <p data-i18n="youlist.desc">Ordena tus suscripciones de YouTube en listas por tema y ve solo lo nuevo de cada una. Extensión para Chrome.</p>
+                <div class="meta">
+                  <span class="tag tag-tool" data-i18n="tag.tool">Herramienta</span>
+                  <span class="tag tag-addon" data-i18n="tag.extension">Extensión</span>
+                  <span class="tag tag-chrome">Chrome</span>
+                </div>
+                <div class="project-actions">
+                  <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/youlist/eoebdcfjbcekibmejjakkgenbfdcoddm" target="_blank" rel="noopener noreferrer" aria-label="YouList en Chrome Web Store" data-i18n-aria="youlist.aria">Chrome Web Store</a>
+                </div>
+              </div>
+            </article>
+
             <article class="card project" data-group="juegos">
               <div class="project-visual has-banner banner-full">
                 <img class="project-banner" src="assets/apps/banners/rocketa.jpg?v=20261019" alt="" data-i18n-src="rocketa.banner" />
-                <img class="project-logo" src="assets/apps/rocketa.png" alt="Icono de Rocketa" data-i18n-alt="rocketa.alt" />
               </div>
               <div class="project-body">
-                <h3>Rocketa</h3>
+                <h4>Rocketa</h4>
                 <p data-i18n="rocketa.desc">Elige el momento justo para despegar y deja que la gravedad te lleve hasta la meta. 64 niveles de precisión.</p>
                 <div class="meta">
                   <span class="tag tag-game" data-i18n="tag.game">Juego</span>
@@ -243,37 +230,33 @@
                 </div>
               </div>
             </article>
+            </div>
+          </div>
 
-            <article class="card project" data-group="juegos">
-              <div class="project-visual has-banner banner-full">
-                <img class="project-banner" src="assets/apps/banners/pasarratos.png?v=20261104" alt="" />
-                <img class="project-logo" src="assets/apps/pasarratos.png" alt="Icono de Pasarratos" data-i18n-alt="pasarratos.alt" />
-              </div>
+          <div class="project-group">
+            <h3 class="group-title" data-i18n="filters.games">Juegos</h3>
+            <div class="projects projects-compact">
+            <article class="card project project-compact" data-group="juegos">
+              <img class="project-logo" src="assets/apps/pasarratos.png" alt="Icono de Pasarratos" data-i18n-alt="pasarratos.alt" />
               <div class="project-body">
-                <h3>Pasarratos</h3>
-                <p data-i18n="pasarratos.desc">17 pasatiempos de números, palabras y lógica: sudoku, crucigrama, sopa de letras y más. Con reto del día, niveles y logros.</p>
+                <h4>Pasarratos</h4>
+                <p data-i18n="pasarratos.desc">17 pasatiempos de números, palabras y lógica, con reto del día.</p>
                 <div class="meta">
-                  <span class="tag tag-game" data-i18n="tag.game">Juego</span>
                   <span class="tag tag-web">Web</span>
-                  <span class="tag tag-android">Android</span>
+                  <span class="tag tag-android" data-i18n="pasarratos.android">Android, próximamente</span>
                 </div>
                 <div class="project-actions">
                   <a class="btn btn-primary" href="https://pasarratos.piconeratech.com/" target="_blank" rel="noopener noreferrer" aria-label="Pasarratos, jugar en el navegador" data-i18n-aria="pasarratos.aria" data-i18n="cta.play">Jugar</a>
-                  <span class="btn btn-soon" data-i18n="pasarratos.android">Android, próximamente</span>
                 </div>
               </div>
             </article>
 
-            <article class="card project" data-group="juegos">
-              <div class="project-visual has-banner banner-full">
-                <img class="project-banner" src="assets/apps/banners/bingame.jpg?v=20261126" alt="" data-i18n-src="bingame.banner" />
-                <img class="project-logo" src="assets/apps/bingame.png" alt="Icono de Bingame" data-i18n-alt="bingame.alt" />
-              </div>
+            <article class="card project project-compact" data-group="juegos">
+              <img class="project-logo" src="assets/apps/bingame.png" alt="Icono de Bingame" data-i18n-alt="bingame.alt" />
               <div class="project-body">
-                <h3>Bingame</h3>
-                <p data-i18n="bingame.desc">Bingo callejero: sal a pasear y tacha lo que ves en tu cartón. Juega en pareja con el mismo código o añade casillas de tu barrio.</p>
+                <h4>Bingame</h4>
+                <p data-i18n="bingame.desc">Bingo callejero: sal a pasear y tacha lo que ves.</p>
                 <div class="meta">
-                  <span class="tag tag-game" data-i18n="tag.game">Juego</span>
                   <span class="tag tag-web">Web</span>
                 </div>
                 <div class="project-actions">
@@ -282,16 +265,12 @@
               </div>
             </article>
 
-            <article class="card project" data-group="juegos">
-              <div class="project-visual has-banner banner-full">
-                <img class="project-banner" src="assets/apps/banners/gravitest.jpg?v=20261223" alt="" />
-                <img class="project-logo" src="assets/apps/gravitest.png" alt="Icono de Gravitest" data-i18n-alt="gravitest.alt" />
-              </div>
+            <article class="card project project-compact" data-group="juegos">
+              <img class="project-logo" src="assets/apps/gravitest.png" alt="Icono de Gravitest" data-i18n-alt="gravitest.alt" />
               <div class="project-body">
-                <h3>Gravitest</h3>
-                <p data-i18n="gravitest.desc">Coloca y gira torres de colores para que la canica baje hasta la meta. 40 niveles en 5 mundos, tablero en 3D y un reto nuevo cada día.</p>
+                <h4>Gravitest</h4>
+                <p data-i18n="gravitest.desc">Coloca torres para que la canica baje hasta la meta. 40 niveles en 3D.</p>
                 <div class="meta">
-                  <span class="tag tag-game" data-i18n="tag.game">Juego</span>
                   <span class="tag tag-web">Web</span>
                 </div>
                 <div class="project-actions">
@@ -300,16 +279,12 @@
               </div>
             </article>
 
-            <article class="card project" data-group="juegos">
-              <div class="project-visual has-banner banner-full">
-                <img class="project-banner" src="assets/apps/banners/chessquest.jpg?v=20261223" alt="" />
-                <img class="project-logo" src="assets/apps/chessquest.png" alt="Icono de ChessQuest" data-i18n-alt="chessquest.alt" />
-              </div>
+            <article class="card project project-compact" data-group="juegos">
+              <img class="project-logo" src="assets/apps/chessquest.png" alt="Icono de ChessQuest" data-i18n-alt="chessquest.alt" />
               <div class="project-body">
-                <h3>ChessQuest</h3>
-                <p data-i18n="chessquest.desc">Estrategia y preguntas para dos: recluta tu ejército de fantasía, avanza por el tablero y gana cada duelo respondiendo. Vence quien derrote al rey rival.</p>
+                <h4>ChessQuest</h4>
+                <p data-i18n="chessquest.desc">Estrategia y preguntas para dos: gana cada duelo respondiendo.</p>
                 <div class="meta">
-                  <span class="tag tag-game" data-i18n="tag.game">Juego</span>
                   <span class="tag tag-web">Web</span>
                 </div>
                 <div class="project-actions">
@@ -318,16 +293,47 @@
               </div>
             </article>
 
-            <article class="card project" data-group="apps">
-              <div class="project-visual has-banner banner-full">
-                <img class="project-banner" src="assets/apps/banners/comi2.jpg?v=20261031" alt="" />
-                <img class="project-logo" src="assets/apps/comi2.png" alt="Icono de Comi2" data-i18n-alt="comi2.alt" />
-              </div>
+            <article class="card project project-compact" data-group="juegos">
+              <img class="project-logo" src="assets/apps/shame.svg?v=20261022" alt="Icono de Shame!" data-i18n-alt="shame.alt" />
               <div class="project-body">
-                <h3>Comi2</h3>
-                <p data-i18n="comi2.desc">Planifica el menú de la semana con lo que tienes en la despensa, guarda tus recetas y saca la lista de la compra. Sin cuentas: en el navegador o en Android.</p>
+                <h4>Shame!</h4>
+                <p data-i18n="shame.desc">Un móvil en el centro y cartas que piden anécdotas.</p>
                 <div class="meta">
-                  <span class="tag tag-app" data-i18n="tag.app">App</span>
+                  <span class="tag tag-group" data-i18n="tag.group">En grupo</span>
+                  <span class="tag tag-android">Android</span>
+                </div>
+                <div class="project-actions">
+                  <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.shame.juego&amp;referrer=utm_source%3Dpiconeratech%26utm_medium%3Dweb" target="_blank" rel="noopener noreferrer" aria-label="Shame! en Google Play" data-i18n-aria="shame.aria"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/es_badge_web_generic.png" alt="" width="646" height="250" data-i18n-src="play.badge" /></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card project project-compact" data-group="juegos">
+              <img class="project-logo" src="assets/apps/tetengocalado.png" alt="Icono de TeTengoCalado" data-i18n-alt="tetengocalado.alt" />
+              <div class="project-body">
+                <h4>TeTengoCalado</h4>
+                <p data-i18n="tetengocalado.desc">Todos responden en secreto y tú adivinas el orden.</p>
+                <div class="meta">
+                  <span class="tag tag-group" data-i18n="tag.group">En grupo</span>
+                  <span class="tag tag-web">Web</span>
+                </div>
+                <div class="project-actions">
+                  <a class="btn btn-primary" href="https://tetengocalado.com/es" target="_blank" rel="noopener noreferrer" aria-label="TeTengoCalado, jugar en el navegador" data-i18n-aria="tetengocalado.aria" data-i18n-href="tetengocalado.url" data-i18n="cta.play">Jugar</a>
+                </div>
+              </div>
+            </article>
+            </div>
+          </div>
+
+          <div class="project-group">
+            <h3 class="group-title" data-i18n="filters.apps">Apps</h3>
+            <div class="projects projects-compact">
+            <article class="card project project-compact" data-group="apps">
+              <img class="project-logo" src="assets/apps/comi2.png" alt="Icono de Comi2" data-i18n-alt="comi2.alt" />
+              <div class="project-body">
+                <h4>Comi2</h4>
+                <p data-i18n="comi2.desc">El menú de la semana, tus recetas y la lista de la compra.</p>
+                <div class="meta">
                   <span class="tag tag-web">Web</span>
                   <span class="tag tag-android">Android</span>
                 </div>
@@ -338,72 +344,12 @@
               </div>
             </article>
 
-            <article class="card project" data-group="juegos">
-              <div class="project-visual has-banner">
-                <img class="project-banner" src="assets/apps/banners/shame.jpg?v=20260927e" alt="" />
-                <img class="project-logo" src="assets/apps/shame.svg?v=20261022" alt="Icono de Shame!" data-i18n-alt="shame.alt" />
-              </div>
+            <article class="card project project-compact" data-group="apps">
+              <img class="project-logo" src="assets/apps/colorete.svg" alt="Icono de Colorete" data-i18n-alt="colorete.alt" />
               <div class="project-body">
-                <h3>Shame!</h3>
-                <p data-i18n="shame.desc">Un móvil en el centro y cartas que piden anécdotas. Contadlas en voz alta y descubrid lo que nunca os habíais dicho.</p>
+                <h4>Colorete</h4>
+                <p data-i18n="colorete.desc">78 dibujos para colorear en tablet y fichas para imprimir.</p>
                 <div class="meta">
-                  <span class="tag tag-game" data-i18n="tag.game">Juego</span>
-                  <span class="tag tag-group" data-i18n="tag.group">En grupo</span>
-                  <span class="tag tag-android">Android</span>
-                </div>
-                <div class="project-actions">
-                  <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.shame.juego&amp;referrer=utm_source%3Dpiconeratech%26utm_medium%3Dweb" target="_blank" rel="noopener noreferrer" aria-label="Shame! en Google Play" data-i18n-aria="shame.aria"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/es_badge_web_generic.png" alt="" width="646" height="250" data-i18n-src="play.badge" /></a>
-                </div>
-              </div>
-            </article>
-
-            <article class="card project" data-group="apps">
-              <div class="project-visual has-banner">
-                <img class="project-banner" src="assets/apps/banners/mestruendo.jpg" alt="" />
-                <img class="project-logo" src="assets/apps/mestruendo.svg" alt="Icono de Mestruendo" data-i18n-alt="mestruendo.alt" />
-              </div>
-              <div class="project-body">
-                <h3>Mestruendo</h3>
-                <p data-i18n="mestruendo.desc">Registra tu ciclo y tus síntomas y consulta predicciones y estadísticas. Privado: todo se guarda en tu dispositivo.</p>
-                <div class="meta">
-                  <span class="tag tag-app" data-i18n="tag.app">App</span>
-                  <span class="tag tag-android">Android</span>
-                </div>
-                <div class="project-actions">
-                  <span class="btn btn-soon" data-i18n="tag.soon">Próximamente</span>
-                </div>
-              </div>
-            </article>
-
-            <article class="card project" data-group="juegos">
-              <div class="project-visual has-banner banner-full">
-                <img class="project-banner" src="assets/apps/banners/tetengocalado.jpg?v=20261025" alt="" data-i18n-src="tetengocalado.banner" />
-                <img class="project-logo" src="assets/apps/tetengocalado.png" alt="Icono de TeTengoCalado" data-i18n-alt="tetengocalado.alt" />
-              </div>
-              <div class="project-body">
-                <h3>TeTengoCalado</h3>
-                <p data-i18n="tetengocalado.desc">Todos responden en secreto y tú adivinas el orden. Un juego en grupo para ver cuánto conoces a tu gente.</p>
-                <div class="meta">
-                  <span class="tag tag-game" data-i18n="tag.game">Juego</span>
-                  <span class="tag tag-group" data-i18n="tag.group">En grupo</span>
-                  <span class="tag tag-web">Web</span>
-                </div>
-                <div class="project-actions">
-                  <a class="btn btn-primary" href="https://tetengocalado.com/es" target="_blank" rel="noopener noreferrer" aria-label="TeTengoCalado, jugar en el navegador" data-i18n-aria="tetengocalado.aria" data-i18n-href="tetengocalado.url" data-i18n="cta.play">Jugar</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="card project" data-group="apps">
-              <div class="project-visual has-banner banner-full">
-                <img class="project-banner" src="assets/apps/banners/colorete.jpg?v=20261215" alt="" />
-                <img class="project-logo" src="assets/apps/colorete.svg" alt="Icono de Colorete" data-i18n-alt="colorete.alt" />
-              </div>
-              <div class="project-body">
-                <h3>Colorete</h3>
-                <p data-i18n="colorete.desc">Para colorear en tablet: 78 dibujos en tres niveles, colorear por números, laboratorio de mezclas y fichas para imprimir. Tus fotos también se convierten en láminas.</p>
-                <div class="meta">
-                  <span class="tag tag-app" data-i18n="tag.app">App</span>
                   <span class="tag tag-web">Web</span>
                 </div>
                 <div class="project-actions">
@@ -412,16 +358,31 @@
               </div>
             </article>
 
-            <article class="card project" data-group="herramientas">
-              <div class="project-visual has-banner banner-full">
-                <img class="project-banner" src="assets/apps/banners/quotadock.png?v=20261025" alt="" data-i18n-src="quotadock.banner" />
-                <img class="project-logo" src="assets/apps/quotadock.svg" alt="Icono de QuotaDock" data-i18n-alt="quotadock.alt" />
-              </div>
+            <article class="card project project-compact" data-group="apps">
+              <img class="project-logo" src="assets/apps/mestruendo.svg" alt="Icono de Mestruendo" data-i18n-alt="mestruendo.alt" />
               <div class="project-body">
-                <h3>QuotaDock</h3>
-                <p data-i18n="quotadock.desc">Mira cuánto te queda de tus cuotas de IA sin abrir nada: un icono junto al reloj con todos tus proveedores. Para Windows.</p>
+                <h4>Mestruendo</h4>
+                <p data-i18n="mestruendo.desc">Tu ciclo y tus síntomas, solo en tu dispositivo.</p>
                 <div class="meta">
-                  <span class="tag tag-tool" data-i18n="tag.tool">Herramienta</span>
+                  <span class="tag tag-android">Android</span>
+                </div>
+                <div class="project-actions">
+                  <span class="btn btn-soon" data-i18n="tag.soon">Próximamente</span>
+                </div>
+              </div>
+            </article>
+            </div>
+          </div>
+
+          <div class="project-group">
+            <h3 class="group-title" data-i18n="filters.tools">Herramientas</h3>
+            <div class="projects projects-compact">
+            <article class="card project project-compact" data-group="herramientas">
+              <img class="project-logo" src="assets/apps/quotadock.svg" alt="Icono de QuotaDock" data-i18n-alt="quotadock.alt" />
+              <div class="project-body">
+                <h4>QuotaDock</h4>
+                <p data-i18n="quotadock.desc">Lo que te queda de tus cuotas de IA, junto al reloj.</p>
+                <div class="meta">
                   <span class="tag tag-windows">Windows</span>
                   <span class="tag tag-opensource" data-i18n="tag.opensource">Código abierto</span>
                 </div>
@@ -430,6 +391,7 @@
                 </div>
               </div>
             </article>
+            </div>
           </div>
         </div>
       </section>
@@ -492,7 +454,7 @@
       </div>
     </footer>
 
-    <script src="js/main.js?v=20261223"></script>
-    <script src="js/stats.js?v=20261210b"></script>
+    <script src="js/main.js?v=20261223b"></script>
+    <script src="js/stats.js?v=20261223b"></script>
   </body>
 </html>

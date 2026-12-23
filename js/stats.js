@@ -45,7 +45,7 @@
   // Botones de proyecto (tienda, jugar, abrir app, GitHub)
   const card=el.closest('article.project');
   if(card&&el.tagName==='A'){
-   const nombre=(card.querySelector('h3')||{}).textContent||'?';
+   const nombre=(card.querySelector('h4')||{}).textContent||'?';
    stat('clic_proyecto',{proyecto:nombre.trim(),destino:destino(el),categoria:card.dataset.group,url:el.href},true);
    return;
   }

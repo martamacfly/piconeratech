@@ -532,14 +532,6 @@ h2 {
   flex: none;
 }
 
-.filter-divider {
-  flex: none;
-  width: 1px;
-  height: 1.6rem;
-  margin: 0 0.2rem;
-  background: var(--line);
-}
-
 .filter {
   flex: none;
   display: inline-flex;
@@ -653,9 +645,41 @@ h2 {
 }
 
 @media (min-width: 1040px) {
-  .projects {
+  .projects-featured {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .projects-compact {
     grid-template-columns: repeat(3, 1fr);
   }
+}
+
+.project-group + .project-group {
+  margin-top: 2.2rem;
+}
+
+.group-title {
+  margin: 0 0 0.9rem;
+  font-size: 1.3rem;
+}
+
+.projects-featured .project-visual.has-banner,
+.projects-featured .project-visual.has-banner.banner-full {
+  height: auto;
+  aspect-ratio: 2 / 1;
+}
+
+.projects-featured .project {
+  padding: 0;
+}
+
+.projects-featured .project-visual.has-banner.banner-full .project-banner {
+  height: 100%;
+  object-fit: cover;
+}
+
+.projects-featured .project-visual.has-banner.banner-wide .project-banner {
+  object-fit: contain;
 }
 
 .project {
@@ -743,7 +767,7 @@ h2 {
   flex: 1;
 }
 
-.project h3 {
+.project h4 {
   margin: 0;
   font-size: 1.2rem;
 }
@@ -806,6 +830,11 @@ h2 {
   border-radius: 10px;
 }
 
+/* La insignia en español solo trae margen arriba y abajo. */
+html[lang="es"] .play-badge {
+  margin-inline: 0;
+}
+
 .play-badge img {
   display: block;
   height: 3.6rem;
@@ -832,6 +861,33 @@ h2 {
 
 .btn-soon:hover {
   transform: none;
+}
+
+.project-compact {
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 0.9rem;
+  padding: 1rem;
+}
+
+.project-compact .project-logo {
+  flex: none;
+  width: 3.5rem;
+  height: 3.5rem;
+  object-fit: contain;
+  border-radius: 0.9rem;
+  box-shadow: 0 4px 12px rgba(44, 42, 40, 0.14);
+}
+
+.project-compact .project-body {
+  align-self: stretch;
+  min-width: 0;
+  padding: 0;
+  gap: 0.25rem;
+}
+
+.project-compact .project-actions .btn {
+  padding: 0.4rem 0.9rem;
 }
 
 .approach {

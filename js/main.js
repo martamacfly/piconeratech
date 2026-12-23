@@ -32,18 +32,13 @@ const copy = {
     "pillars.3.text": "Tecnología cercana, nacida de lo que hace falta.",
     "work.eyebrow": "Porfolio",
     "work.title": "Proyectos",
-    "work.intro":
-      "Una selección de lo que ya existe en GitHub. Esta base se irá completando con capturas, tiendas y casos.",
+    "work.intro": "Apps, juegos y herramientas que hemos hecho porque nos hacían falta.",
+    "work.featured": "Destacados",
     "filters.label": "Filtrar proyectos",
     "filters.all": "Todos",
     "filters.apps": "Apps",
     "filters.games": "Juegos",
     "filters.tools": "Herramientas",
-    "filters.android": "Android",
-    "filters.web": "Web",
-    "filters.desktop": "Escritorio",
-    "filters.group": "En grupo",
-    "filters.soon": "Próximamente",
     "youlist.aria": "YouList en Chrome Web Store",
     "youlist.alt": "Icono de YouList",
     "youlist.desc":
@@ -54,10 +49,9 @@ const copy = {
     "comi2.aria": "Comi2, abrir la app",
     "comi2.repoAria": "Comi2 en GitHub",
     "comi2.alt": "Icono de Comi2",
-    "comi2.desc":
-      "Planifica el menú de la semana con lo que tienes en la despensa, guarda tus recetas y saca la lista de la compra. Sin cuentas: en el navegador o en Android.",
+    "comi2.desc": "El menú de la semana, tus recetas y la lista de la compra.",
     "mestruendo.alt": "Icono de Mestruendo",
-    "mestruendo.desc": "Registra tu ciclo y tus síntomas y consulta predicciones y estadísticas. Privado: todo se guarda en tu dispositivo.",
+    "mestruendo.desc": "Tu ciclo y tus síntomas, solo en tu dispositivo.",
     "moybi.alt": "Icono de MoyBi",
     "moybi.aria": "MoyBi en Google Play",
     "moybi.desc": "Cataloga tus monedas y billetes con fotos y etiquetas y ordénalos en colecciones. Todo guardado en tu dispositivo.",
@@ -68,35 +62,30 @@ const copy = {
     "rocketa.desc": "Elige el momento justo para despegar y deja que la gravedad te lleve hasta la meta. 64 niveles de precisión.",
     "shame.alt": "Icono de Shame!",
     "shame.aria": "Shame! en Google Play",
-    "shame.desc": "Un móvil en el centro y cartas que piden anécdotas. Contadlas en voz alta y descubrid lo que nunca os habíais dicho.",
+    "shame.desc": "Un móvil en el centro y cartas que piden anécdotas.",
     "colorete.aria": "Colorete, abrir la app",
     "colorete.alt": "Icono de Colorete",
-    "colorete.desc": "Para colorear en tablet: 78 dibujos en tres niveles, colorear por números, laboratorio de mezclas y fichas para imprimir. Tus fotos también se convierten en láminas.",
+    "colorete.desc": "78 dibujos para colorear en tablet y fichas para imprimir.",
     "gravitest.alt": "Icono de Gravitest",
     "gravitest.aria": "Gravitest, jugar en el navegador",
-    "gravitest.desc": "Coloca y gira torres de colores para que la canica baje hasta la meta. 40 niveles en 5 mundos, tablero en 3D y un reto nuevo cada día.",
+    "gravitest.desc": "Coloca torres para que la canica baje hasta la meta. 40 niveles en 3D.",
     "chessquest.alt": "Icono de ChessQuest",
     "chessquest.aria": "ChessQuest, jugar en el navegador",
-    "chessquest.desc": "Estrategia y preguntas para dos: recluta tu ejército de fantasía, avanza por el tablero y gana cada duelo respondiendo. Vence quien derrote al rey rival.",
+    "chessquest.desc": "Estrategia y preguntas para dos: gana cada duelo respondiendo.",
     "bingame.alt": "Icono de Bingame",
     "bingame.aria": "Bingame, jugar en el navegador",
-    "bingame.banner": "assets/apps/banners/bingame.jpg?v=20261126",
-    "bingame.desc": "Bingo callejero: sal a pasear y tacha lo que ves en tu cartón. Juega en pareja con el mismo código o añade casillas de tu barrio.",
+    "bingame.desc": "Bingo callejero: sal a pasear y tacha lo que ves.",
     "tetengocalado.aria": "TeTengoCalado, jugar en el navegador",
     "tetengocalado.alt": "Icono de TeTengoCalado",
-    "tetengocalado.banner": "assets/apps/banners/tetengocalado.jpg?v=20261025",
-    "tetengocalado.desc":
-      "Todos responden en secreto y tú adivinas el orden. Un juego en grupo para ver cuánto conoces a tu gente.",
+    "tetengocalado.desc": "Todos responden en secreto y tú adivinas el orden.",
     "tetengocalado.url": "https://tetengocalado.com/es",
     "pasarratos.alt": "Icono de Pasarratos",
     "pasarratos.aria": "Pasarratos, jugar en el navegador",
     "pasarratos.android": "Android, próximamente",
-    "pasarratos.desc":
-      "17 pasatiempos de números, palabras y lógica: sudoku, crucigrama, sopa de letras y más. Con reto del día, niveles y logros.",
+    "pasarratos.desc": "17 pasatiempos de números, palabras y lógica, con reto del día.",
     "quotadock.aria": "QuotaDock en GitHub: código y descargas para Windows",
     "quotadock.alt": "Icono de QuotaDock",
-    "quotadock.banner": "assets/apps/banners/quotadock.png?v=20261025",
-    "quotadock.desc": "Mira cuánto te queda de tus cuotas de IA sin abrir nada: un icono junto al reloj con todos tus proveedores. Para Windows.",
+    "quotadock.desc": "Lo que te queda de tus cuotas de IA, junto al reloj.",
     "tag.game": "Juego",
     "tag.app": "App",
     "tag.tool": "Herramienta",
@@ -156,18 +145,13 @@ const copy = {
     "pillars.3.text": "Close technology, born from what is needed.",
     "work.eyebrow": "Portfolio",
     "work.title": "Projects",
-    "work.intro":
-      "A selection of what already lives on GitHub. This page will grow with screenshots, stores, and case studies.",
+    "work.intro": "Apps, games and tools we built because we needed them.",
+    "work.featured": "Featured",
     "filters.label": "Filter projects",
     "filters.all": "All",
     "filters.apps": "Apps",
     "filters.games": "Games",
     "filters.tools": "Tools",
-    "filters.android": "Android",
-    "filters.web": "Web",
-    "filters.desktop": "Desktop",
-    "filters.group": "Party",
-    "filters.soon": "Coming soon",
     "youlist.aria": "YouList on the Chrome Web Store",
     "youlist.alt": "YouList icon",
     "youlist.desc": "Sort your YouTube subscriptions into lists by topic and see only what's new in each. A Chrome extension.",
@@ -177,9 +161,9 @@ const copy = {
     "comi2.aria": "Comi2, open the app",
     "comi2.repoAria": "Comi2 on GitHub",
     "comi2.alt": "Comi2 icon",
-    "comi2.desc": "Plan the week's menu from what's in your pantry, keep your recipes, and get the shopping list. No account needed: in the browser or on Android.",
+    "comi2.desc": "Your weekly menu, your recipes and the shopping list.",
     "mestruendo.alt": "Mestruendo icon",
-    "mestruendo.desc": "Log your cycle and symptoms and check predictions and statistics. Private: everything is stored on your device.",
+    "mestruendo.desc": "Your cycle and symptoms, only on your device.",
     "moybi.alt": "MoyBi icon",
     "moybi.aria": "MoyBi on Google Play",
     "moybi.desc": "Catalog your coins and banknotes with photos and tags, and sort them into collections. Everything stored on your device.",
@@ -190,35 +174,30 @@ const copy = {
     "rocketa.desc": "Pick the right moment to launch and let gravity carry you to the goal. 64 levels of precision.",
     "shame.alt": "Shame! icon",
     "shame.aria": "Shame! on Google Play",
-    "shame.desc": "One phone in the middle and cards that ask for anecdotes. Tell them out loud and find out what you'd never told each other.",
+    "shame.desc": "One phone in the middle and cards that ask for anecdotes.",
     "colorete.aria": "Colorete, open the app",
     "colorete.alt": "Colorete icon",
-    "colorete.desc": "Coloring made for tablets: 78 drawings in three levels, color by number, a color-mixing lab and printable worksheets. Your photos turn into coloring pages too.",
+    "colorete.desc": "78 drawings to color on a tablet, plus printable worksheets.",
     "gravitest.alt": "Gravitest icon",
     "gravitest.aria": "Gravitest, play in your browser",
-    "gravitest.desc": "Place and turn colourful towers so the marble rolls down to the goal. 40 levels across 5 worlds, a 3D board and a new challenge every day. In Spanish.",
+    "gravitest.desc": "Place towers so the marble rolls down to the goal. 40 levels in 3D. In Spanish.",
     "chessquest.alt": "ChessQuest icon",
     "chessquest.aria": "ChessQuest, play in your browser",
-    "chessquest.desc": "Strategy meets trivia for two players: recruit your fantasy army, cross the board and win each duel by answering. Defeat the rival king to win. In Spanish.",
+    "chessquest.desc": "Strategy meets trivia for two: win each duel by answering. In Spanish.",
     "bingame.alt": "Bingame icon",
     "bingame.aria": "Bingame, play in your browser",
-    "bingame.banner": "assets/apps/banners/bingame-en.jpg?v=20261126",
-    "bingame.desc": "Street bingo: go for a walk and mark off what you spot on your card. Play as a pair with the same code or add squares from your neighbourhood.",
+    "bingame.desc": "Street bingo: go for a walk and mark off what you spot.",
     "tetengocalado.aria": "TeTengoCalado, play in your browser",
     "tetengocalado.alt": "TeTengoCalado icon",
-    "tetengocalado.banner": "assets/apps/banners/tetengocalado-en.jpg?v=20261025",
-    "tetengocalado.desc":
-      "Everyone answers in secret and you guess the order. A group game to see how well you know your people.",
+    "tetengocalado.desc": "Everyone answers in secret and you guess the order.",
     "tetengocalado.url": "https://tetengocalado.com/en",
     "pasarratos.alt": "Pasarratos icon",
     "pasarratos.aria": "Pasarratos, play in your browser",
     "pasarratos.android": "Android coming soon",
-    "pasarratos.desc":
-      "17 number, word and logic puzzles: sudoku, crosswords, word search and more. With a daily challenge, levels and achievements.",
+    "pasarratos.desc": "17 number, word and logic puzzles, with a daily challenge.",
     "quotadock.aria": "QuotaDock on GitHub: source code and Windows downloads",
     "quotadock.alt": "QuotaDock icon",
-    "quotadock.banner": "assets/apps/banners/quotadock-en.png?v=20261025",
-    "quotadock.desc": "See how much of your AI quotas you have left without opening anything: an icon beside the clock with all your providers. For Windows.",
+    "quotadock.desc": "What's left of your AI quotas, next to the clock.",
     "tag.game": "Game",
     "tag.app": "App",
     "tag.tool": "Tool",
@@ -355,17 +334,7 @@ if (navSections.length) {
   window.addEventListener("resize", updateCurrentNav);
 }
 
-const filterTests = {
-  all: () => true,
-  android: (card) => card.querySelector(".tag-android"),
-  web: (card) => card.querySelector(".tag-web"),
-  escritorio: (card) => card.querySelector(".tag-windows, .tag-chrome"),
-  grupo: (card) => card.querySelector(".tag-group"),
-  soon: (card) => card.querySelector(".btn-soon"),
-};
-
-const matchesFilter = (card, filter) =>
-  Boolean(filterTests[filter] ? filterTests[filter](card) : card.dataset.group === filter);
+const matchesFilter = (card, filter) => filter === "all" || card.dataset.group === filter;
 
 const filterBar = document.querySelector(".filters");
 
@@ -403,6 +372,9 @@ filters.forEach((button) => {
         void card.offsetWidth;
         card.classList.add("is-entering");
       }
+    });
+    document.querySelectorAll(".project-group").forEach((group) => {
+      group.classList.toggle("hidden", !group.querySelector(".project:not(.hidden)"));
     });
   });
 });
