@@ -50,10 +50,10 @@
    stat('clic_proyecto',{proyecto:nombre.trim(),destino:destino(el),categoria:card.dataset.group,url:el.href},true);
    return;
   }
-  // Páginas propias de una app: el botón de la tienda cuenta igual que en la portada
+  // Páginas propias: el botón de la tienda o de jugar cuenta igual que en la portada
   const pagina=document.body.dataset;
-  if(pagina.proyecto&&el.tagName==='A'&&destino(el)==='google_play'){
-   stat('clic_proyecto',{proyecto:pagina.proyecto,destino:'google_play',categoria:pagina.categoria,url:el.href,desde:'pagina_propia'},true);
+  if(pagina.proyecto&&el.tagName==='A'&&el.matches('.play-badge,.btn-primary')){
+   stat('clic_proyecto',{proyecto:pagina.proyecto,destino:destino(el),categoria:pagina.categoria,url:el.href,desde:'pagina_propia'},true);
    return;
   }
   if(el.dataset.filter){stat('filtro_proyectos',{filtro:el.dataset.filter});return}
