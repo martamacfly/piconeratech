@@ -457,6 +457,65 @@ h2 {
   font-size: 0.98rem;
 }
 
+.pillars .proof strong {
+  display: block;
+  color: var(--white);
+  font-size: 2.4rem;
+  line-height: 1.1;
+}
+
+.services {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 800px) {
+  .services {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.service {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.service h3 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.service p {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.service .service-example {
+  font-size: 0.92rem;
+}
+
+.service-example a {
+  color: var(--copper-deep);
+}
+
+.service-link {
+  margin-top: auto;
+  padding: 0.5rem 0;
+  align-self: flex-start;
+  color: var(--copper-deep);
+  font-weight: 600;
+}
+
+.service-link::after {
+  content: " →";
+}
+
+.service a:focus-visible {
+  outline: 2px solid var(--copper);
+  outline-offset: 3px;
+}
+
 .wave {
   display: block;
   width: 100%;
@@ -905,9 +964,15 @@ html[lang="es"] .play-badge {
   gap: 1rem;
 }
 
-@media (min-width: 800px) {
+@media (min-width: 600px) {
   .steps {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1040px) {
+  .steps {
+    grid-template-columns: repeat(4, 1fr);
   }
 }
 
@@ -1029,7 +1094,7 @@ html[lang="es"] .play-badge {
   padding: 2rem;
 }
 
-@media (max-width: 799px) {
+@media (max-width: 899px) {
   .menu-toggle {
     display: inline-block;
   }

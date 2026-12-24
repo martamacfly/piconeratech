@@ -73,6 +73,6 @@
    const id=e.target.id;
    if(e.isIntersecting&&!vistas.has(id)){vistas.add(id);stat('seccion_vista',{seccion:id});io.unobserve(e.target)}
   }),{rootMargin:'0px 0px -50% 0px'}); // cuenta cuando la sección llega a la mitad de la pantalla (algunas son más altas que la pantalla)
-  ['proyectos','enfoque','contacto'].forEach(id=>{const s=document.getElementById(id);if(s)io.observe(s)});
+  ['servicios','proyectos','enfoque','contacto'].forEach(id=>{const s=document.getElementById(id);if(s)io.observe(s)});
  }
 })();
