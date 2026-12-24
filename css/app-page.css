@@ -35,6 +35,10 @@
 }
 
 .app-store {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
   margin: 1.6rem 0 0;
 }
 
@@ -112,6 +116,20 @@
   color: var(--ink-soft);
 }
 
+/* Capturas apaisadas: escritorio, tablet y paneles */
+.window {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 0.9rem;
+  box-shadow: var(--shadow);
+}
+
+.window img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 @media (min-width: 600px) {
   .app-features {
     grid-template-columns: repeat(2, 1fr);
@@ -126,5 +144,26 @@
   .app-steps,
   .app-features {
     grid-template-columns: repeat(3, 1fr);
+  }
+
+  .app-hero.is-wide {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .app-steps.is-wide {
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+  }
+
+  .app-steps.is-wide li {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 3rem;
+    align-items: center;
+  }
+
+  .app-steps.is-wide h3 {
+    margin-top: 0;
+    font-size: 1.5rem;
   }
 }
